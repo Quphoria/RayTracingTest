@@ -1,5 +1,0 @@
-matplotlib
-numpy
-numpy-stl
-Pillow
-lxml
