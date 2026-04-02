@@ -1,0 +1,6 @@
+env*/
+renders/
+**/__pycache__/
+*.pyproj
+*.3mf
+*.stl
